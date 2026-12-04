@@ -31,8 +31,18 @@ Validação técnica em 4 de dezembro de 2026:
 - Foram exercitados: resposta válida e entrada malformada, pista, ajuda contextual, apresentação de percurso, troca de idioma, gravação/persistência/exclusão de uma nota de teste, filtros de biblioteca e trajetória de Collatz.
 - A vista estreita teve 375 pixels úteis em um iframe de 390 pixels: sem overflow horizontal na abertura e no laboratório; menu móvel e MathML conferidos.
 - O link de salto manteve a rota e focou o conteúdo principal. As páginas verificadas não tinham identificadores HTML duplicados.
-- A publicação só será declarada depois de confirmação do GitHub Pages. Os resultados anteriores são de desenvolvimento e build.
+- O build e a publicação no GitHub Actions passaram; a página pública e o laboratório 3D foram abertos no endereço de produção.
 
 ## Expansão
 
 Preencher lacunas entre pré-requisitos com exemplos e revisão; ampliar traduções; revisar com educadores e usuários de tecnologias assistivas. Integrações opcionais devem manter a experiência local e proteger credenciais no servidor adequado, sem tornar o conteúdo principal pago.
+
+## Publicação confirmada
+
+- Endereço: https://sidineyr.github.io/math/
+- Publicação conferida em 4 de dezembro de 2026, com HTTPS ativo.
+- Commit do aplicativo publicado: `adaec8fcd3c6e2306e0044c46bc5679f52b96b97`.
+- Execução: https://github.com/sidineyr/math/actions/runs/47259688462 (build e deploy concluídos com sucesso na segunda tentativa, após ativação inicial do Pages).
+- A apresentação do guia e o carregamento do laboratório de planificação foram conferidos no domínio público, incluindo o módulo 3D vetorial e as fórmulas.
+
+Atualizações posteriores apenas neste relatório e no README não alteram os arquivos do aplicativo publicado.

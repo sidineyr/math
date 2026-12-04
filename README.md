@@ -2,6 +2,8 @@
 
 Um site educacional de **Sidiney Rodrigues, pedagogo e desenvolvedor de projetos educacionais**, para observar, experimentar e compreender matemática. Dos primeiros números a uma apresentação responsável de fundamentos e perguntas avançadas, o estudo acontece sem notas, ranking ou cadastro.
 
+**[Abrir o Math!](https://sidineyr.github.io/math/)** · [Ver o código](https://github.com/sidineyr/math)
+
 O projeto reúne **31 encontros originais em 19 percursos**, **10 laboratórios** (seis em 3D), um guia com apresentação e pistas locais, caderno no navegador, biblioteca de 18 recursos/coleções e nove fichas de paradoxos e fronteiras.
 
 ## O que esta versão oferece
