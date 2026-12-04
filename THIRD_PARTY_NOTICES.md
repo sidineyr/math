@@ -19,3 +19,7 @@ As cenas matemáticas, SVGs, falas e aulas do Math! são originais, salvo a imag
 A biblioteca em `src/data/catalog.ts` e `content/resources.json` registra autoria, produtor, idioma, condições de acesso, licença conhecida ou necessidade de verificação, URL e data. O uso padrão é somente indicação por link. Cada fonte mantém suas condições; crédito não concede permissão de reprodução ou adaptação.
 
 O Math! não representa Khan Academy, IMPA, OpenStax, MIT, Cambridge, GeoGebra, Desmos, Amplify, 3Blue1Brown, PhET, Richard Hammack, Clay, os pesquisadores citados ou Stanford como parceiros do projeto.
+
+## Contador de acessos
+
+Hits, de silentsoft: https://github.com/silentsoft/hits. Usa-se o serviço de indicador externo, sem copiar seu código. Chave pública: `sidineyr.github.io/math`. Estatísticas somente leitura: https://hits.sh/api/urns/sidineyr.github.io/math. Política do fornecedor: https://hits.sh/privacy/. Início da contagem: 04/12/2026. Não são visitantes únicos.

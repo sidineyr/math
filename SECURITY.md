@@ -8,6 +8,7 @@ O núcleo é estático e não exige credenciais. Não há chaves privadas ou de 
 - O explorador de Collatz aceita inteiros positivos de até 30 algarismos, usa BigInt e limita passos e magnitude.
 - Recursos externos são links com `noopener noreferrer`. Não se carregam iframes de terceiros automaticamente.
 - Não há coleta de nome, e-mail, idade exata, câmera ou microfone. A voz opcional depende do navegador/sistema.
+- O contador Hits carrega uma imagem com chave pública fixa apenas em produção, uma vez por abertura do documento e com `no-referrer`. Nenhum caderno, resposta, busca, identificador de estudante ou segredo é enviado. A política distingue carregamentos de pessoas únicas.
 - GitHub Pages e sites externos podem manter registros próprios. A política do app descreve essa distinção.
 - Dependências são fixadas no lockfile. Segredos nunca pertencem a código, build, exemplos, issues ou logs. Variáveis de build de uma aplicação estática são públicas.
 

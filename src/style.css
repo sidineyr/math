@@ -22,3 +22,6 @@
 .module-tour-button{margin:0 0 24px}.lab-canvas{touch-action:none}.lab-canvas>svg{display:block;width:100%;height:100%}
 
 .mobile-menu-primary{display:none!important}@media(max-width:760px){.mobile-menu-primary{display:block!important}.lab-control{font-size:.88rem}.model-results th,.model-results td{font-size:.88rem}.library-filters>label{font-size:.88rem}}
+
+/* Persistent counter: outside route renders; no external scripts. */
+.site-access-counter{max-width:1180px;margin:0 auto;padding:0 28px 35px;color:var(--muted);font-size:.875rem;line-height:1.65}.site-access-counter[hidden]{display:none}.site-access-counter strong{color:var(--ink);display:block;margin-bottom:10px}.site-access-counter img{display:block;height:20px;margin:8px 0}.site-access-counter p{max-width:75ch;margin:8px 0}.site-access-counter a{display:inline-block;margin:0 20px 0 0;text-underline-offset:3px}
