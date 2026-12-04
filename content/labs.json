@@ -1,0 +1,112 @@
+[
+  {
+    "id": "blocks",
+    "title": "Blocos que viram números",
+    "subtitle": "Agrupar muda a escrita, preserva a quantidade.",
+    "dimension": "2D",
+    "module": "M01",
+    "question": "Como 1 centena se relaciona com 10 dezenas?",
+    "formula": "n=100c+10d+u",
+    "explanation": "Cada bloco grande representa 100, cada barra representa 10 e cada ponto representa 1. O número informa a quantidade total, mesmo quando os agrupamentos mudam.",
+    "limitation": "Os ícones têm tamanhos de leitura: as legendas indicam o valor representado."
+  },
+  {
+    "id": "fractions",
+    "title": "Partes que se encontram",
+    "subtitle": "Uma soma, um mesmo tamanho de parte.",
+    "dimension": "2D",
+    "module": "M02",
+    "question": "Como somar partes de um mesmo todo?",
+    "formula": "\\frac12+\\frac13=\\frac36+\\frac26=\\frac56",
+    "explanation": "A unidade de referência é a mesma. Repartir em partes iguais menores permite contar partes do mesmo tamanho.",
+    "limitation": "As barras representam o mesmo todo; não compare frações de unidades diferentes sem antes definir a relação."
+  },
+  {
+    "id": "nets",
+    "title": "Do plano ao cubo",
+    "subtitle": "Seis faces, um espaço por dentro.",
+    "dimension": "3D",
+    "module": "M04",
+    "question": "O que acontece com as faces ao dobrar a planificação?",
+    "formula": "A=6a^2,\\qquad V=a^3",
+    "explanation": "Uma planificação do cubo tem seis quadrados de lado a. As dobradiças apenas mudam a posição das faces. O volume indicado é o do cubo completamente fechado.",
+    "limitation": "As faces representam superfícies ideais. O volume exibido corresponde ao cubo completamente fechado."
+  },
+  {
+    "id": "sections",
+    "title": "Cortar para enxergar",
+    "subtitle": "Um plano atravessa uma esfera.",
+    "dimension": "3D",
+    "module": "M04",
+    "question": "Por que os cortes próximos aos polos são menores?",
+    "formula": "r=\\sqrt{1-h^2},\\qquad A=\\pi(1-h^2)",
+    "explanation": "Em uma esfera unitária, um plano horizontal na altura h corta um círculo de raio r. O teorema de Pitágoras relaciona h, r e o raio 1.",
+    "limitation": "O modelo é uma esfera de raio 1. As aproximações decimais exibidas são arredondadas."
+  },
+  {
+    "id": "vectors",
+    "title": "Uma matriz transforma",
+    "subtitle": "Veja o determinante mudar o volume.",
+    "dimension": "3D",
+    "module": "M12",
+    "question": "O que um fator negativo muda no espaço?",
+    "formula": "A=\\operatorname{diag}(a,b,c),\\qquad\\det A=abc",
+    "explanation": "A transformação multiplica cada coordenada por seu fator. O volume do cubo unitário passa a |abc|; o sinal do determinante informa a orientação.",
+    "limitation": "Esta experiência usa matrizes diagonais. Transformações lineares gerais também podem envolver cisalhamento e rotação."
+  },
+  {
+    "id": "derivative",
+    "title": "Da secante à tangente",
+    "subtitle": "Aproximar é diferente de dividir por zero.",
+    "dimension": "2D",
+    "module": "M11",
+    "question": "Qual é a inclinação de x² no ponto escolhido?",
+    "formula": "\\frac{(x+h)^2-x^2}{h}=2x+h\\quad(h\\ne0)",
+    "explanation": "A inclinação da secante é 2x+h. Quando h se aproxima de zero, ela se aproxima de 2x, a derivada. O cálculo da secante sempre usa h diferente de zero.",
+    "limitation": "O gráfico tem uma janela finita e a menor distância do controle ainda é positiva; o limite é uma afirmação matemática."
+  },
+  {
+    "id": "revolution",
+    "title": "Discos que se aproximam de um volume",
+    "subtitle": "Uma soma finita encontra uma integral.",
+    "dimension": "3D",
+    "module": "M11",
+    "question": "O que muda quando usamos discos mais finos?",
+    "formula": "V=\\pi\\int_0^1t^{2p}dt=\\frac{\\pi}{2p+1}",
+    "explanation": "O raio é r(t)=t^p, com 0≤t≤1. Cada disco usa o raio no ponto médio do intervalo. Mais discos refinam a aproximação do sólido de revolução.",
+    "limitation": "A malha e a soma são finitas. A integral fornece o volume exato ideal, independentemente do desenho."
+  },
+  {
+    "id": "gradient",
+    "title": "Em qual direção subir?",
+    "subtitle": "Uma superfície, duas direções de mudança.",
+    "dimension": "3D",
+    "module": "M13",
+    "question": "Como o gradiente se relaciona com a altura?",
+    "formula": "f(x,y)=x^2+y^2,\\qquad\\nabla f=(2x,2y)",
+    "explanation": "O ponto alto está na superfície; a seta do gradiente está no plano do domínio. Ela indica a direção de maior aumento local quando o gradiente não é nulo.",
+    "limitation": "No ponto (0,0), o gradiente é zero: a seta não aponta uma direção privilegiada. Não confunda o vetor do domínio com a coordenada de altura."
+  },
+  {
+    "id": "probability",
+    "title": "O acaso não tira nota",
+    "subtitle": "Previsão e frequência na mesma mesa.",
+    "dimension": "2D",
+    "module": "M08",
+    "question": "Cem lançamentos precisam reproduzir a probabilidade exata?",
+    "formula": "f_N=\\frac{\\text{caras}}N",
+    "explanation": "Cada lançamento é simulado de modo independente com a probabilidade p escolhida. A frequência é uma observação da amostra, não o valor teórico obrigatório.",
+    "limitation": "A simulação usa um gerador pseudoaleatório do navegador. Uma sequência finita não demonstra uma lei para todas as sequências."
+  },
+  {
+    "id": "mobius",
+    "title": "Uma volta muda o lado",
+    "subtitle": "Percorra a borda de uma faixa de Möbius.",
+    "dimension": "3D",
+    "module": "M16",
+    "question": "Quantas voltas são necessárias para completar a borda?",
+    "formula": "( (1+v\\cos\\tfrac u2)\\cos u, (1+v\\cos\\tfrac u2)\\sin u, v\\sin\\tfrac u2 )",
+    "explanation": "O marcador mantém v fixo na borda. Após u=2π está no outro lado da secção inicial; após u=4π retorna ao ponto inicial. A faixa tem uma única componente de borda.",
+    "limitation": "A malha é uma aproximação visual. O comportamento do parâmetro ajuda a investigar, mas a demonstração topológica precisa de argumentos."
+  }
+]

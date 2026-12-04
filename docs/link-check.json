@@ -1,0 +1,132 @@
+{
+  "checkedAt": "2026-12-04T03:15:05.660Z",
+  "note": "HTTP alcançável não verifica autoria, acessibilidade ou licença. Restrições e falhas de rede não significam automaticamente link quebrado.",
+  "results": [
+    {
+      "url": "https://arxiv.org/abs/1312.7748",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://arxiv.org/abs/1312.7748"
+    },
+    {
+      "url": "https://nrich.maths.org/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://nrich.maths.org/"
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/"
+    },
+    {
+      "url": "https://openstax.org/new-subjects/math-books",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://openstax.org/new-subjects/math-books"
+    },
+    {
+      "url": "https://phet.colorado.edu/en/simulations/filter?subjects=math&type=html",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://phet.colorado.edu/en/simulations/filter?subjects=math&type=html"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/axiom-choice/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://plato.stanford.edu/entries/axiom-choice/"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/continuum-hypothesis/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://plato.stanford.edu/entries/continuum-hypothesis/"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/russell-paradox/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://plato.stanford.edu/entries/russell-paradox/"
+    },
+    {
+      "url": "https://polypad.amplify.com/p",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://polypad.amplify.com/p"
+    },
+    {
+      "url": "https://portaldaobmep.impa.br/index.php/modulo/index",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://portaldaobmep.impa.br/index.php/modulo/index"
+    },
+    {
+      "url": "https://richardhammack.github.io/BookOfProof/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://richardhammack.github.io/BookOfProof/"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2019/09/10/almost-all-collatz-orbits-attain-almost-bounded-values/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://terrytao.wordpress.com/2019/09/10/almost-all-collatz-orbits-attain-almost-bounded-values/"
+    },
+    {
+      "url": "https://www.3blue1brown.com/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://www.3blue1brown.com/"
+    },
+    {
+      "url": "https://www.claymath.org/millennium-problems/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://www.claymath.org/millennium-problems/"
+    },
+    {
+      "url": "https://www.claymath.org/millennium/p-vs-np/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://www.claymath.org/millennium/p-vs-np/"
+    },
+    {
+      "url": "https://www.claymath.org/millennium/poincare-conjecture/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://www.claymath.org/millennium/poincare-conjecture/"
+    },
+    {
+      "url": "https://www.claymath.org/millennium/riemann-hypothesis/",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://www.claymath.org/millennium/riemann-hypothesis/"
+    },
+    {
+      "url": "https://www.desmos.com/3d",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://www.desmos.com/3d"
+    },
+    {
+      "url": "https://www.geogebra.org/download",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://www.geogebra.org/download"
+    },
+    {
+      "url": "https://www.khanacademy.org/math",
+      "status": 200,
+      "result": "reachable",
+      "finalUrl": "https://www.khanacademy.org/math"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://sidineyr.github.io/math/content/schemas/catalog.schema.json",
+  "title":"Math! — catálogo de conteúdo",
+  "type":"object",
+  "required":["schemaVersion","referenceDate","modules","lessons","resources","frontiers","labs"],
+  "properties":{
+    "schemaVersion":{"const":1},"referenceDate":{"type":"string","format":"date"},
+    "modules":{"type":"array","minItems":19,"items":{"$ref":"#/$defs/module"}},
+    "lessons":{"type":"array","minItems":31,"items":{"$ref":"#/$defs/lesson"}},
+    "resources":{"type":"array","minItems":12,"items":{"$ref":"#/$defs/resource"}},
+    "frontiers":{"type":"array","minItems":5,"items":{"$ref":"#/$defs/frontier"}},
+    "labs":{"type":"array","minItems":10,"items":{"$ref":"#/$defs/lab"}}
+  },
+  "$defs":{
+    "module":{"type":"object","required":["id","title","summary","question","prerequisites","level","en","es"],"properties":{"id":{"type":"string","pattern":"^M[0-9]{2}$"},"title":{"type":"string","minLength":3},"summary":{"type":"string"},"question":{"type":"string"},"prerequisites":{"type":"array","items":{"type":"string"},"uniqueItems":true},"level":{"enum":["begin","connect","advance"]},"en":{"type":"string"},"es":{"type":"string"},"lab":{"type":"string"}}},
+    "lessonContent":{"type":"object","required":["title","question","goal","explore","definition","representations","worked","task","hints","solution","check","misconception","transfer","reflect"],"properties":{"title":{"type":"string"},"question":{"type":"string"},"goal":{"type":"string"},"explore":{"type":"string"},"definition":{"type":"string"},"representations":{"type":"array","minItems":2,"items":{"type":"string"}},"worked":{"type":"object","required":["question","steps","result"],"properties":{"question":{"type":"string"},"steps":{"type":"array","minItems":3,"items":{"type":"string"}},"result":{"type":"string"}}},"task":{"type":"string"},"hints":{"type":"array","minItems":3,"items":{"type":"string"}},"solution":{"type":"string"},"check":{"type":"string"},"misconception":{"type":"string"},"transfer":{"type":"string"},"reflect":{"type":"string"}}},
+    "lesson":{"allOf":[{"$ref":"#/$defs/lessonContent"},{"type":"object","required":["id","module","sources","duration"],"properties":{"id":{"type":"string"},"module":{"type":"string"},"duration":{"type":"number","minimum":1},"sources":{"type":"array","minItems":1,"items":{"type":"string"}},"translations":{"type":"object","properties":{"en":{"$ref":"#/$defs/lessonContent"},"es":{"$ref":"#/$defs/lessonContent"}}}}}]},
+    "resource":{"type":"object","required":["id","title","producer","creators","url","languages","topics","format","description","access","useMode","license","checkedAt","accessibility"],"properties":{"id":{"type":"string"},"creators":{"type":"array","minItems":1,"items":{"type":"string"}},"url":{"type":"string","format":"uri"},"useMode":{"const":"external-link"},"checkedAt":{"type":"string","format":"date"}}},
+    "frontier":{"type":"object","required":["id","title","category","simple","precise","exploration","limits","prerequisites","creators","sourceId","statusSourceUrl","statusCheckedAt"],"properties":{"id":{"type":"string"},"category":{"enum":["proved","paradox","independent","open"]},"statusSourceUrl":{"type":"string","format":"uri"},"statusCheckedAt":{"type":"string","format":"date"},"prerequisites":{"type":"array","items":{"type":"string"}}}},
+    "lab":{"type":"object","required":["id","title","dimension","module","question","formula","explanation","limitation"],"properties":{"id":{"type":"string"},"dimension":{"enum":["2D","3D"]},"formula":{"type":"string"},"limitation":{"type":"string"}}},
+    "tutorScene":{"type":"object","required":["id","language","caption","action"],"properties":{"id":{"type":"string"},"language":{"enum":["pt-BR","en","es"]},"caption":{"type":"string"},"action":{"enum":["next","lesson","lab","search","path"]},"assetSource":{"type":"string","format":"uri"}}}
+  }
+}

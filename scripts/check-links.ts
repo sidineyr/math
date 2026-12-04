@@ -1,0 +1,7 @@
+import {resources,frontiers} from '../src/data/catalog';
+import {writeFileSync,mkdirSync} from 'node:fs';
+const urls=[...new Set([...resources.map(r=>r.url),...frontiers.map(f=>f.statusSourceUrl)])];
+const results:{url:string;status:number|null;result:string;finalUrl?:string}[]=[];
+for(let i=0;i<urls.length;i+=5)await Promise.all(urls.slice(i,i+5).map(async url=>{try{const r=await fetch(url,{method:'GET',signal:AbortSignal.timeout(18000),headers:{'User-Agent':'Math-Educational-LinkCheck/1.0 (+https://github.com/sidineyr/math)'}});const status=r.status;await r.body?.cancel();results.push({url,status,result:r.ok?'reachable':status===401||status===403||status===429?'restricted-or-rate-limited':'review-needed',finalUrl:r.url});}catch{results.push({url,status:null,result:'network-or-timeout'});}}));
+mkdirSync('docs',{recursive:true});writeFileSync('docs/link-check.json',JSON.stringify({checkedAt:new Date().toISOString(),note:'HTTP alcançável não verifica autoria, acessibilidade ou licença. Restrições e falhas de rede não significam automaticamente link quebrado.',results:results.sort((a,b)=>a.url.localeCompare(b.url))},null,2)+'\n');
+console.log(JSON.stringify({total:results.length,reachable:results.filter(r=>r.result==='reachable').length,restricted:results.filter(r=>r.result==='restricted-or-rate-limited').length,review:results.filter(r=>!['reachable','restricted-or-rate-limited'].includes(r.result)).length}));

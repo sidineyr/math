@@ -1,0 +1,251 @@
+[
+  {
+    "id": "M00",
+    "title": "Um mundo de quantidades",
+    "en": "A world of quantities",
+    "es": "Un mundo de cantidades",
+    "summary": "Contar, comparar, estimar e encontrar padrões.",
+    "question": "Como saber se duas coleções têm a mesma quantidade?",
+    "level": "begin",
+    "prerequisites": [],
+    "lab": "blocks"
+  },
+  {
+    "id": "M01",
+    "title": "Números que fazem sentido",
+    "en": "Numbers that make sense",
+    "es": "Números con sentido",
+    "summary": "Valor posicional e os significados das operações.",
+    "question": "Por que um mesmo algarismo pode valer tanto mais?",
+    "level": "begin",
+    "prerequisites": [
+      "M00"
+    ],
+    "lab": "blocks"
+  },
+  {
+    "id": "M02",
+    "title": "Partes de um mesmo todo",
+    "en": "Parts of the same whole",
+    "es": "Partes de un mismo todo",
+    "summary": "Frações, decimais, razões e porcentagens.",
+    "question": "Como comparar partes de tamanhos diferentes?",
+    "level": "begin",
+    "prerequisites": [
+      "M01"
+    ],
+    "lab": "fractions"
+  },
+  {
+    "id": "M03",
+    "title": "Os números têm estrutura",
+    "en": "The structure of numbers",
+    "es": "La estructura de los números",
+    "summary": "Inteiros, divisibilidade, primos, potências e raízes.",
+    "question": "Por que a raiz de um quadrado nem sempre devolve o número inicial?",
+    "level": "connect",
+    "prerequisites": [
+      "M01",
+      "M02"
+    ]
+  },
+  {
+    "id": "M04",
+    "title": "Formas, espaço e medida",
+    "en": "Shape, space and measure",
+    "es": "Formas, espacio y medida",
+    "summary": "Ângulos, áreas, volumes, simetrias e planificações.",
+    "question": "Como uma figura plana se transforma em um sólido?",
+    "level": "begin",
+    "prerequisites": [
+      "M01"
+    ],
+    "lab": "nets"
+  },
+  {
+    "id": "M05",
+    "title": "A linguagem das relações",
+    "en": "The language of relationships",
+    "es": "El lenguaje de las relaciones",
+    "summary": "Igualdade, variáveis, expressões e equações.",
+    "question": "O que podemos mudar sem desfazer uma igualdade?",
+    "level": "connect",
+    "prerequisites": [
+      "M01",
+      "M03"
+    ]
+  },
+  {
+    "id": "M06",
+    "title": "Uma coisa muda, outra também",
+    "en": "One thing changes, so does another",
+    "es": "Una cosa cambia y otra también",
+    "summary": "Funções, tabelas, gráficos e modelos.",
+    "question": "O que um gráfico conta sobre duas grandezas?",
+    "level": "connect",
+    "prerequisites": [
+      "M02",
+      "M05"
+    ]
+  },
+  {
+    "id": "M07",
+    "title": "Distâncias, curvas e ângulos",
+    "en": "Distances, curves and angles",
+    "es": "Distancias, curvas y ángulos",
+    "summary": "Pitágoras, trigonometria e geometria analítica.",
+    "question": "Como medir um caminho que não podemos percorrer?",
+    "level": "connect",
+    "prerequisites": [
+      "M04",
+      "M06"
+    ]
+  },
+  {
+    "id": "M08",
+    "title": "O acaso e os dados",
+    "en": "Chance and data",
+    "es": "El azar y los datos",
+    "summary": "Probabilidade, variabilidade e leitura crítica de dados.",
+    "question": "Uma moeda justa precisa dar metade cara?",
+    "level": "connect",
+    "prerequisites": [
+      "M02"
+    ],
+    "lab": "probability"
+  },
+  {
+    "id": "M09",
+    "title": "Conexões e algoritmos",
+    "en": "Connections and algorithms",
+    "es": "Conexiones y algoritmos",
+    "summary": "Contagem, grafos, recorrências e complexidade.",
+    "question": "Que caminhos uma rede permite percorrer?",
+    "level": "connect",
+    "prerequisites": [
+      "M03",
+      "M05"
+    ]
+  },
+  {
+    "id": "M10",
+    "title": "Por que isso é verdade?",
+    "en": "Why is it true?",
+    "es": "¿Por qué es verdad?",
+    "summary": "Lógica, conjuntos, demonstrações e contraexemplos.",
+    "question": "Mil exemplos bastam para demonstrar uma afirmação?",
+    "level": "connect",
+    "prerequisites": [
+      "M05"
+    ]
+  },
+  {
+    "id": "M11",
+    "title": "A matemática da mudança",
+    "en": "The mathematics of change",
+    "es": "La matemática del cambio",
+    "summary": "Limites, derivadas e a primeira ideia de integral.",
+    "question": "Qual é a inclinação de uma curva em um ponto?",
+    "level": "advance",
+    "prerequisites": [
+      "M06",
+      "M07"
+    ],
+    "lab": "derivative"
+  },
+  {
+    "id": "M12",
+    "title": "Transformar o espaço",
+    "en": "Transforming space",
+    "es": "Transformar el espacio",
+    "summary": "Vetores, matrizes, espaços e determinantes.",
+    "question": "Uma matriz pode mudar um volume?",
+    "level": "advance",
+    "prerequisites": [
+      "M05",
+      "M07",
+      "M10"
+    ],
+    "lab": "vectors"
+  },
+  {
+    "id": "M13",
+    "title": "Mais de uma direção",
+    "en": "More than one direction",
+    "es": "Más de una dirección",
+    "summary": "Superfícies, gradientes e sistemas que evoluem.",
+    "question": "Por onde uma superfície cresce mais depressa?",
+    "level": "advance",
+    "prerequisites": [
+      "M11",
+      "M12"
+    ],
+    "lab": "gradient"
+  },
+  {
+    "id": "M14",
+    "title": "O infinito com precisão",
+    "en": "Infinity with precision",
+    "es": "El infinito con precisión",
+    "summary": "Convergência, séries, análise e erro numérico.",
+    "question": "O número 0,999… fica um pouco antes de 1?",
+    "level": "advance",
+    "prerequisites": [
+      "M10",
+      "M11"
+    ]
+  },
+  {
+    "id": "M15",
+    "title": "Simetrias e estruturas",
+    "en": "Symmetry and structure",
+    "es": "Simetrías y estructuras",
+    "summary": "Aritmética modular, grupos e teoria dos números.",
+    "question": "O que os relógios ensinam sobre álgebra?",
+    "level": "advance",
+    "prerequisites": [
+      "M03",
+      "M10"
+    ]
+  },
+  {
+    "id": "M16",
+    "title": "Espaços que surpreendem",
+    "en": "Surprising spaces",
+    "es": "Espacios que sorprenden",
+    "summary": "Topologia, superfícies e diferentes infinitos.",
+    "question": "Uma faixa pode ter uma única borda?",
+    "level": "advance",
+    "prerequisites": [
+      "M04",
+      "M10"
+    ],
+    "lab": "mobius"
+  },
+  {
+    "id": "M17",
+    "title": "Modelar para compreender",
+    "en": "Modelling to understand",
+    "es": "Modelar para comprender",
+    "summary": "Otimização e conexões com arte, música e ciências.",
+    "question": "Qual retângulo usa melhor uma cerca?",
+    "level": "connect",
+    "prerequisites": [
+      "M05",
+      "M06"
+    ]
+  },
+  {
+    "id": "M18",
+    "title": "Na fronteira das perguntas",
+    "en": "At the frontier of questions",
+    "es": "En la frontera de las preguntas",
+    "summary": "Paradoxos, fundamentos e problemas em aberto.",
+    "question": "Como uma regra simples pode levar a uma pergunta ainda sem solução?",
+    "level": "advance",
+    "prerequisites": [
+      "M03",
+      "M10"
+    ]
+  }
+]

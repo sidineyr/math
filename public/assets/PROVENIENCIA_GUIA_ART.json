@@ -1,0 +1,16 @@
+{
+  "file": "guia-art-original.png",
+  "sourceUrl": "https://raw.githubusercontent.com/sidineyr/art/main/assets/intro-boas-vindas.png",
+  "sourcePage": "https://github.com/sidineyr/art/blob/main/assets/intro-boas-vindas.png",
+  "originManifest": "https://github.com/sidineyr/art/blob/main/assets/INTRODUCTIONS.json",
+  "authorshipStatement": "https://github.com/sidineyr/art/blob/main/README.md",
+  "producer": "Sidiney Rodrigues / projeto ART",
+  "creation": "Imagem do guia gerada para o ART a partir da referência do personagem do Callguid indicada pelo autor; documentado em assets/INTRODUCTIONS.json e README.md.",
+  "reuseScope": "Reutilização no projeto Math! do mesmo autor, conforme pedido explícito de tutor como no ART. Isto não declara licença geral de terceiros nem endosso externo.",
+  "bytes": 115536,
+  "width": 256,
+  "height": 256,
+  "sha256": "88f3ad9e5deaa058804ebc7bab485f00d34a93cfc9537d50859192b389186143",
+  "checkedAt": "2026-12-03",
+  "modifications": "Nenhuma; cópia binária do PNG público original."
+}

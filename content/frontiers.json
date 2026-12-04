@@ -1,0 +1,183 @@
+[
+  {
+    "id": "decimal",
+    "title": "0,999… é igual a 1?",
+    "category": "proved",
+    "label": "Resultado demonstrado",
+    "question": "Há algum número entre a dízima e 1?",
+    "simple": "Nos números reais, 0,999… e 1 são duas representações do mesmo número. Cada truncamento é menor que 1; a dízima infinita é o limite desses truncamentos.",
+    "precise": "A soma ∑ de k=1 até infinito de 9·10^(−k) é uma série geométrica: (9/10)/(1−1/10)=1. Não sobra um “último espacinho” positivo.",
+    "exploration": "Calcule 1−0,9; 1−0,99; 1−0,999. A diferença é 10^(−n) no truncamento de n casas.",
+    "limits": "Uma sequência de desenhos finitos ilustra a aproximação. A igualdade usa o limite na definição da dízima infinita.",
+    "prerequisites": [
+      "M02",
+      "M11",
+      "M14"
+    ],
+    "creators": "Explicação original do Math!; referências de cálculo para aprofundamento.",
+    "sourceId": "R04",
+    "statusSourceUrl": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "statusCheckedAt": "2026-12-03"
+  },
+  {
+    "id": "russell",
+    "title": "O conjunto que desafia a própria regra",
+    "category": "paradox",
+    "label": "Paradoxo de fundamentos",
+    "question": "O conjunto de todos os conjuntos que não pertencem a si mesmos pertence a si mesmo?",
+    "simple": "Se pertencesse a si mesmo, sua regra diria que não pertence. Se não pertencesse, a regra diria que pertence. A formação irrestrita desse conjunto produz uma contradição.",
+    "precise": "Suponha R={x | x∉x}. Então R∈R se, e somente se, R∉R. Sistemas axiomáticos não permitem formar qualquer conjunto a partir de qualquer condição sem restrições.",
+    "exploration": "Examine separadamente as duas suposições: R pertence a R; R não pertence a R. Em cada caso, aplique a regra.",
+    "limits": "Não é uma demonstração de que toda a matemática é inconsistente. É necessário especificar quais princípios de formação de conjuntos estão sendo usados.",
+    "prerequisites": [
+      "M10",
+      "M16"
+    ],
+    "creators": "Bertrand Russell; contexto por Harry Deutsch, Oliver Marshall e Andrew David Irvine.",
+    "sourceId": "R16",
+    "statusSourceUrl": "https://plato.stanford.edu/entries/russell-paradox/",
+    "statusCheckedAt": "2026-12-03"
+  },
+  {
+    "id": "banach-tarski",
+    "title": "Uma esfera pode virar duas?",
+    "category": "proved",
+    "label": "Teorema contraintuitivo",
+    "question": "O que acontece se as partes não têm um volume bem definido?",
+    "simple": "Na matemática, com hipóteses como o axioma da escolha, uma bola tridimensional admite decomposições em conjuntos especiais que podem ser reorganizados em duas bolas congruentes à primeira.",
+    "precise": "As partes da decomposição não são peças físicas mensuráveis. A aditividade usual do volume não pode ser aplicada a esses conjuntos como a sólidos comuns.",
+    "exploration": "Compare recortes usuais, cujo volume se conserva, com a hipótese de que cada “parte” precisa ser mensurável. Qual condição mudou?",
+    "limits": "Não é uma máquina para duplicar matéria. Uma animação com malhas finitas não reproduz a decomposição não mensurável do teorema.",
+    "prerequisites": [
+      "M10",
+      "M14",
+      "M16"
+    ],
+    "creators": "Stefan Banach e Alfred Tarski; exposição sobre escolha por John L. Bell.",
+    "sourceId": "R18",
+    "statusSourceUrl": "https://plato.stanford.edu/entries/axiom-choice/",
+    "statusCheckedAt": "2026-12-03"
+  },
+  {
+    "id": "continuum",
+    "title": "Existem tamanhos intermediários de infinito?",
+    "category": "independent",
+    "label": "Independente de ZFC, se consistente",
+    "question": "Há um tamanho de conjunto entre os naturais e os reais?",
+    "simple": "A hipótese do contínuo afirma que não há cardinalidade estritamente intermediária. Os resultados de Gödel e Cohen mostram que os axiomas usuais de ZFC não decidem essa afirmação, se forem consistentes.",
+    "precise": "Assumindo ZFC consistente, tanto ZFC+CH quanto ZFC+¬CH são consistentes. “Independente” precisa indicar o sistema axiomático ao qual se refere.",
+    "exploration": "Comece com correspondências entre naturais e pares. Depois descubra por que a diagonal de Cantor muda a comparação com os reais.",
+    "limits": "Independência de ZFC não significa uma prova simples de que “não existe resposta”. Novos axiomas e questões sobre sua justificação são parte da pesquisa.",
+    "prerequisites": [
+      "M10",
+      "M14",
+      "M16"
+    ],
+    "creators": "Georg Cantor; resultados de Kurt Gödel e Paul Cohen; exposição de Peter Koellner.",
+    "sourceId": "R17",
+    "statusSourceUrl": "https://plato.stanford.edu/entries/continuum-hypothesis/",
+    "statusCheckedAt": "2026-12-03"
+  },
+  {
+    "id": "poincare",
+    "title": "Reconhecer um espaço tridimensional",
+    "category": "proved",
+    "label": "Problema histórico resolvido",
+    "question": "Como reconhecer uma esfera de dimensão três sem olhar de fora?",
+    "simple": "A conjectura de Poincaré foi resolvida por Grigori Perelman. É uma pergunta sobre variedades tridimensionais, não apenas sobre a superfície de uma bola comum.",
+    "precise": "Toda 3-variedade fechada e simplesmente conexa é homeomorfa à 3-esfera. A 3-esfera é um espaço tridimensional; a superfície comum de uma bola é uma 2-esfera.",
+    "exploration": "Compare um laço numa esfera comum e num toro. Essa analogia ajuda a discutir conexidade simples, mas não demonstra o resultado em dimensão três.",
+    "limits": "A ilustração em 3D não exibe integralmente uma 3-esfera embutida em quatro dimensões. Preserve a diferença entre dimensão e aparência.",
+    "prerequisites": [
+      "M10",
+      "M16"
+    ],
+    "creators": "Henri Poincaré; solução de Grigori Perelman; registro Clay Mathematics Institute.",
+    "sourceId": "R13",
+    "statusSourceUrl": "https://www.claymath.org/millennium/poincare-conjecture/",
+    "sourceStatusLabel": "Solved",
+    "statusCheckedAt": "2026-12-03"
+  },
+  {
+    "id": "goldbach",
+    "title": "Três primos para um número ímpar",
+    "category": "proved",
+    "label": "Versão ternária demonstrada",
+    "question": "Todo ímpar maior que 5 pode ser escrito como soma de três primos?",
+    "simple": "Sim. Harald Andrés Helfgott demonstrou a versão ternária de Goldbach. Primos podem se repetir: 9=3+3+3.",
+    "precise": "Para todo inteiro ímpar n>5 existem primos p, q e r tais que n=p+q+r. A versão binária, sobre somas de dois primos, é outra afirmação.",
+    "exploration": "Encontre decomposições para 7, 11, 15 e 21. Depois explique por que uma lista de exemplos não substitui o teorema.",
+    "limits": "Não confundir demonstração da versão ternária com demonstração da conjectura forte. A prova completa requer ferramentas avançadas de teoria dos números.",
+    "prerequisites": [
+      "M03",
+      "M10",
+      "M15"
+    ],
+    "creators": "Harald Andrés Helfgott; correspondência histórica de Goldbach e Euler.",
+    "sourceId": "R15",
+    "statusSourceUrl": "https://arxiv.org/abs/1312.7748",
+    "statusCheckedAt": "2026-12-03"
+  },
+  {
+    "id": "collatz",
+    "title": "A pequena regra de Collatz",
+    "category": "open",
+    "label": "Investigação; resultado parcial documentado",
+    "question": "Dividir os pares por 2 e transformar os ímpares em 3n+1 sempre leva a 1?",
+    "simple": "A regra produz trajetórias fáceis de calcular, mas testar trajetórias não demonstra a afirmação para todos os inteiros positivos.",
+    "precise": "Para n positivo, use n/2 se n é par e 3n+1 se n é ímpar. A conjectura afirma que toda órbita encontra 1. O resultado de Tao citado é parcial, sobre quase todas as órbitas em um sentido preciso.",
+    "exploration": "Compare as trajetórias de 6 e 7 no explorador. Observe que crescer temporariamente não impede uma descida posterior.",
+    "limits": "A fonte de 2019 documenta um resultado parcial. Esta ficha não certifica ausência de resultados posteriores: confira a fonte e a literatura atual antes de interpretar um anúncio.",
+    "prerequisites": [
+      "M03",
+      "M09",
+      "M10"
+    ],
+    "creators": "Problema atribuído a Lothar Collatz; referência de pesquisa por Terence Tao.",
+    "sourceId": "R14",
+    "statusSourceUrl": "https://terrytao.wordpress.com/2019/09/10/almost-all-collatz-orbits-attain-almost-bounded-values/",
+    "statusCheckedAt": "2026-12-03"
+  },
+  {
+    "id": "pnp",
+    "title": "Encontrar é tão fácil quanto conferir?",
+    "category": "open",
+    "label": "Problema em aberto no catálogo Clay",
+    "question": "Uma solução rapidamente verificável também pode ser rapidamente encontrada?",
+    "simple": "Certos problemas permitem conferir uma solução candidata com eficiência. P versus NP pergunta se todos os problemas de decisão desse tipo também admitem solução eficiente.",
+    "precise": "A questão é se P=NP para classes de problemas de decisão, usando tempo polinomial em um modelo computacional apropriado. “Rápido” aqui tem um significado assintótico, não um cronômetro.",
+    "exploration": "Invente um pequeno problema de caminho em um grafo. Compare procurar um caminho com conferir um caminho já fornecido.",
+    "limits": "Um programa rápido em exemplos pequenos não resolve a questão geral. Uma analogia não substitui a definição das classes.",
+    "prerequisites": [
+      "M09",
+      "M10"
+    ],
+    "creators": "Stephen Cook e Leonid Levin; descrição oficial Clay Mathematics Institute.",
+    "sourceId": "R13",
+    "statusSourceUrl": "https://www.claymath.org/millennium/p-vs-np/",
+    "sourceStatusLabel": "Unsolved",
+    "statusCheckedAt": "2026-12-03"
+  },
+  {
+    "id": "riemann",
+    "title": "Os primos e os zeros de uma função",
+    "category": "open",
+    "label": "Problema ativo no catálogo Clay",
+    "question": "Uma função complexa pode revelar a organização dos números primos?",
+    "simple": "A hipótese de Riemann conecta os zeros de uma função chamada zeta à distribuição dos números primos. É uma pergunta de análise e teoria dos números.",
+    "precise": "A hipótese afirma que todos os zeros não triviais da função zeta de Riemann têm parte real igual a 1/2. Os zeros triviais não fazem parte desse enunciado.",
+    "exploration": "Observe as diferenças entre primos sucessivos e discuta por que uma tendência global não prevê cada diferença individual.",
+    "limits": "Desenhos de zeros e verificações computacionais finitas não demonstram uma afirmação sobre todos eles.",
+    "prerequisites": [
+      "M03",
+      "M10",
+      "M14",
+      "M15"
+    ],
+    "creators": "Bernhard Riemann; descrição oficial Clay Mathematics Institute.",
+    "sourceId": "R13",
+    "statusSourceUrl": "https://www.claymath.org/millennium/riemann-hypothesis/",
+    "sourceStatusLabel": "Active",
+    "statusCheckedAt": "2026-12-03"
+  }
+]
