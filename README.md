@@ -1,5 +1,7 @@
 # Math! — uma pergunta, muitas descobertas
 
+**Produto educacional.** Quando uma regra matemática funciona? Escolha uma atividade, formule uma hipótese e tente encontrar um exemplo que a contradiga. Registre em quais condições a regra continua válida.
+
 Um site educacional de **Sidiney Rodrigues, pedagogo e desenvolvedor de projetos educacionais**, para observar, experimentar e compreender matemática. Dos primeiros números a uma apresentação responsável de fundamentos e perguntas avançadas, o estudo acontece sem notas, ranking ou cadastro.
 
 **[Abrir o Math!](https://sidineyr.github.io/math/)** · [Ver o código](https://github.com/sidineyr/math)
